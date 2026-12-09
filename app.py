@@ -113,16 +113,18 @@ def validation_rows():
     return rows
 
 
-def chart_layout(fig, height=360):
+def chart_layout(fig, height=460):
     fig.update_layout(
-        height=height, paper_bgcolor="white", plot_bgcolor="white",
-        font={"family": "DM Sans, Arial", "color": COLORS["ink"], "size": 11},
-        margin={"l": 48, "r": 22, "t": 26, "b": 48},
+        height=height,
+        paper_bgcolor="white",
+        plot_bgcolor="white",
+        font={"family": "DM Sans, Arial", "color": COLORS["ink"], "size": 12},
+        margin={"l": 68, "r": 28, "t": 44, "b": 64},
         hoverlabel={"bgcolor": "#101d32", "font_color": "white"},
-        legend={"orientation": "h", "y": 1.12, "x": 0}
+        legend={"orientation": "h", "y": 1.14, "x": 0},
     )
-    fig.update_xaxes(showgrid=True, gridcolor="#edf0f5", zeroline=False)
-    fig.update_yaxes(showgrid=True, gridcolor="#edf0f5", zeroline=False)
+    fig.update_xaxes(showgrid=True, gridcolor="#edf0f5", zeroline=False, title_standoff=14)
+    fig.update_yaxes(showgrid=True, gridcolor="#edf0f5", zeroline=False, title_standoff=14)
     return fig
 
 

@@ -39,3 +39,31 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',Arial,
 /* Ocultar de forma forzada la barra de herramientas de Plotly */
 .chart-panel .modebar-container,
 .chart-panel .modebar { display: none !important; }
+
+.chart-pair {
+  align-items: stretch;
+}
+
+.chart-panel {
+  min-width: 0;
+  overflow: visible;
+  padding-bottom: 24px;
+}
+
+.chart-panel .panel-title {
+  margin-bottom: 12px;
+}
+
+.chart-panel .small-copy {
+  margin-top: 0;
+  margin-bottom: 14px;
+  line-height: 1.5;
+}
+
+.chart-panel .dash-graph,
+.chart-panel .js-plotly-plot,
+.chart-panel .plot-container,
+.chart-panel .svg-container {
+  width: 100% !important;
+  min-height: 440px;
+}
