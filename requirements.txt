@@ -1,3 +1,4 @@
+gunicorn
 dash>=2.17,<4
 plotly>=5.20
 pandas>=2.0

@@ -223,6 +223,7 @@ def chart_panel(title, graph_id, figure, subtitle=None):
 
 
 app = Dash(__name__, title="London Hedonic Intelligence", suppress_callback_exceptions=True)
+server = app.server
 app.layout = html.Div([
     html.Aside([
         html.Div([html.Div("LHI", className="brand-mark"),
