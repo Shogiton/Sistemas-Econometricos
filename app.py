@@ -133,7 +133,7 @@ def make_scatter_area_price():
     fig = go.Figure()
     fig.add_trace(go.Scatter(
         x=d["area_in_sq_ft"], y=d["price"], mode="markers", name="Viviendas",
-        marker={"size": 36, "opacity": .48, "color": COLORS["blue"]},
+        marker={"size": 6, "opacity": .48, "color": COLORS["blue"]},
         hovertemplate="Área: %{x:,.0f} sq ft<br>Precio: £%{y:,.0f}<extra></extra>"
     ))
     model = engine.models["M1"]
