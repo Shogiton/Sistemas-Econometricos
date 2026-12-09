@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--navy:#101d32;--ink:#17243a;--muted:#718096;--line:#e7ecf3;--bg:#f4f6fa;--blue:#4d7cff;--green:#1c9b79}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',Arial,sans-serif}
+.app-shell{min-height:100vh}
+.sidebar{position:fixed;inset:0 auto 0 0;width:252px;background:var(--navy);color:#fff;padding:28px 20px;display:flex;flex-direction:column;z-index:5}
+.brand{display:flex;align-items:center;gap:12px;padding:3px 5px 42px}
+.brand-mark{width:42px;height:42px;border:1px solid #52627a;border-radius:13px;display:grid;place-items:center;font:800 16px Manrope;color:#b8c9ed}
+.brand-title{font:800 11px Manrope;letter-spacing:1.3px}.brand-subtitle{color:#9eacc1;font-size:10px;letter-spacing:2.2px;margin-top:4px}
+.side-label,.eyebrow{font-size:10px;letter-spacing:1.5px;font-weight:700;color:#8292aa}.side-label{padding:0 10px 13px}
+.nav-list{display:grid;gap:7px}.nav-item{color:#aebbd0;padding:12px 11px;border-radius:9px;font-size:13px;display:flex;align-items:center;gap:12px;text-decoration:none;transition:.2s}
+.nav-item span{width:17px;text-align:center;font-size:17px}.nav-item:hover,.nav-item:focus{background:#233653;color:#fff}
+.side-bottom{margin-top:auto;border-top:1px solid #2c3c54;padding:22px 9px 0;color:#d7deea;font-size:12px;line-height:1.6}
+.side-bottom small{color:#8190a6;font-size:10px}
+.main-content{margin-left:252px;padding:36px clamp(20px,4vw,62px) 24px;max-width:1700px}
+.hero{background:linear-gradient(120deg,#101d32,#1d3555 70%,#29456a);border-radius:19px;padding:42px clamp(24px,4vw,54px);color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #ffffff16;border-radius:50%;right:-50px;top:-130px;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff05}
+.hero .eyebrow{color:#9fb4d4}.hero-title{font:800 clamp(26px,3vw,40px) Manrope;letter-spacing:-1.4px;max-width:760px;margin:12px 0}
+.hero-copy{color:#c1cde0;max-width:690px;line-height:1.7;font-size:14px}.status-pill{display:inline-block;margin-top:14px;padding:8px 11px;border:1px solid #ffffff30;border-radius:30px;font-size:9px;letter-spacing:1px;color:#b9e7d7}.status-pill span{color:#62d5a8;margin-right:7px}
+.metrics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0}
+.metric-card,.panel{background:#fff;border:1px solid var(--line);border-radius:15px;padding:21px;box-shadow:0 5px 20px #182a4608}
+.metric-label{font-size:9px;font-weight:700;letter-spacing:1.2px;color:#8290a5}.metric-value{font:800 clamp(19px,2vw,25px) Manrope;margin:10px 0 5px}.metric-note,.small-copy{font-size:11px;color:var(--muted)}
+.panel{margin:16px 0}.section-header{margin:34px 0 16px}.section-title{font:800 clamp(23px,2.5vw,30px) Manrope;margin:7px 0;letter-spacing:-.7px}.section-subtitle{color:var(--muted);font-size:13px;margin:6px 0 0}
+.panel-title{font:700 17px Manrope;margin:0 0 16px}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}.two-col .panel{margin:0}.two-col p,.panel p{font-size:13px;line-height:1.75;color:#64748b}
+.note{background:#edf3fa;border-left:3px solid #6e91c9;padding:15px 18px;border-radius:8px;font-size:12px;line-height:1.7;color:#52647d;margin:16px 0}
+.content-section{padding-top:12px;margin-top:35px;border-top:1px solid #e4e9f1}
+.sim-layout{display:grid;grid-template-columns:minmax(230px,.7fr) minmax(0,1.7fr);gap:16px;align-items:start}
+.field-label{display:block;font-size:12px;font-weight:700;margin:18px 0 7px}.field-input{width:100%;border:1px solid #dce3ed;border-radius:9px;padding:12px;font:600 14px 'DM Sans';color:var(--ink);outline:none}.field-input:focus{border-color:#7292d0;box-shadow:0 0 0 3px #7292d01c}
+.primary-button{width:100%;border:0;background:#203a5d;color:#fff;border-radius:9px;padding:13px;margin-top:20px;font-weight:700;cursor:pointer}.primary-button:hover{background:#31527d}.input-hint{font-size:10px;color:#8995a7;line-height:1.5;margin-top:12px}
+.prediction-panel{min-height:250px}.empty-state{color:#8995a7;font-size:13px;padding:50px 10px;text-align:center}.result-heading{font:700 14px Manrope;margin-bottom:15px}.prediction-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.prediction-card{border:1px solid var(--line);border-radius:12px;padding:16px}.prediction-name{font:700 12px Manrope;color:#52647d}.prediction-value{font:800 23px Manrope;margin:8px 0}.prediction-subtitle{font-size:10px;color:#8a96a8;margin-bottom:14px}.interval-label{font-size:9px;text-transform:uppercase;letter-spacing:.7px;color:#8a96a8;margin-top:10px}.interval-value{font-size:11px;font-weight:700;margin-top:4px;color:#34445b}
+.error-state{color:#a33b3b;background:#fff1f1;padding:16px;border-radius:9px;font-size:12px}
+.method-list{font-size:13px;line-height:2;color:#52647d}.footer{text-align:center;color:#9aa5b5;font-size:9px;letter-spacing:1.3px;padding:35px 0 12px}
+@media(max-width:1050px){.metrics-grid{grid-template-columns:repeat(2,1fr)}.sidebar{width:220px}.main-content{margin-left:220px}}
+@media(max-width:760px){.sidebar{position:relative;width:100%;height:auto;padding:15px}.brand{padding:0 4px 14px}.side-label,.side-bottom{display:none}.nav-list{display:flex;overflow-x:auto}.nav-item{white-space:nowrap;padding:10px}.main-content{margin:0;padding:18px}.metrics-grid{grid-template-columns:1fr 1fr}.two-col,.sim-layout{grid-template-columns:1fr}.prediction-grid{grid-template-columns:1fr}.hero{padding:28px 22px}}
+/* Gráficos: contenedores y lienzos con altura suficiente */
+.chart-pair{align-items:stretch;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.chart-panel{min-width:0;min-height:530px;height:auto;overflow:visible;padding:24px}
+.chart-panel .panel-title{margin-bottom:10px}
+.chart-panel .dash-graph,
+.chart-panel .js-plotly-plot,
+.chart-panel .plot-container,
+.chart-panel .svg-container{width:100%!important;max-width:100%!important}
+.chart-panel .dash-graph{height:460px!important;min-height:460px!important}
+.chart-panel .js-plotly-plot{height:460px!important}
+@media(max-width:1150px){.chart-pair{grid-template-columns:1fr}}
+@media(max-width:760px){.chart-panel{min-height:500px;padding:16px}.chart-panel .dash-graph,.chart-panel .js-plotly-plot{height:430px!important;min-height:430px!important}}
+
+/* Ocultar de forma forzada la barra de herramientas de Plotly */
+.chart-panel .modebar-container,
+.chart-panel .modebar { display: none !important; }
