@@ -1,4 +1,4 @@
-# London Hedonic Intelligence — versión unificada
+# London Hedonic Intelligence
 
 Aplicación local Dash + motor econométrico + dataset `London.csv`.
 
