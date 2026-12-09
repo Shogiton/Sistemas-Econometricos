@@ -33,18 +33,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',Arial,
 .method-list{font-size:13px;line-height:2;color:#52647d}.footer{text-align:center;color:#9aa5b5;font-size:9px;letter-spacing:1.3px;padding:35px 0 12px}
 @media(max-width:1050px){.metrics-grid{grid-template-columns:repeat(2,1fr)}.sidebar{width:220px}.main-content{margin-left:220px}}
 @media(max-width:760px){.sidebar{position:relative;width:100%;height:auto;padding:15px}.brand{padding:0 4px 14px}.side-label,.side-bottom{display:none}.nav-list{display:flex;overflow-x:auto}.nav-item{white-space:nowrap;padding:10px}.main-content{margin:0;padding:18px}.metrics-grid{grid-template-columns:1fr 1fr}.two-col,.sim-layout{grid-template-columns:1fr}.prediction-grid{grid-template-columns:1fr}.hero{padding:28px 22px}}
-/* Gráficos: contenedores y lienzos con altura suficiente */
-.chart-pair{align-items:stretch;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.chart-panel{min-width:0;min-height:530px;height:auto;overflow:visible;padding:24px}
-.chart-panel .panel-title{margin-bottom:10px}
-.chart-panel .dash-graph,
-.chart-panel .js-plotly-plot,
-.chart-panel .plot-container,
-.chart-panel .svg-container{width:100%!important;max-width:100%!important}
-.chart-panel .dash-graph{height:460px!important;min-height:460px!important}
-.chart-panel .js-plotly-plot{height:460px!important}
-@media(max-width:1150px){.chart-pair{grid-template-columns:1fr}}
-@media(max-width:760px){.chart-panel{min-height:500px;padding:16px}.chart-panel .dash-graph,.chart-panel .js-plotly-plot{height:430px!important;min-height:430px!important}}
+.chart-pair{align-items:stretch}.chart-panel{min-width:0;overflow:hidden}.chart-panel .js-plotly-plot,.chart-panel .plot-container{width:100%!important}.chart-panel .panel-title{margin-bottom:8px}
+@media(max-width:1050px){.chart-pair{grid-template-columns:1fr}}
 
 /* Ocultar de forma forzada la barra de herramientas de Plotly */
 .chart-panel .modebar-container,

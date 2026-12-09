@@ -147,7 +147,7 @@ def make_correlation_heatmap():
     labels = ["Precio", "Área", "Dormitorios"]
     corr = engine.data[cols].corr()
     fig = go.Figure(go.Heatmap(
-        z=corr.values, x=labels, y=labels, zmin=0, zmax=1, colorscale="RdBu",
+        z=corr.values, x=labels, y=labels, zmin=-1, zmax=1, colorscale="RdBu",
         reversescale=True, text=np.round(corr.values, 3), texttemplate="%{text:.3f}",
         hovertemplate="%{y} / %{x}: %{z:.3f}<extra></extra>"
     ))
@@ -215,18 +215,10 @@ def make_error_comparison():
 
 
 def chart_panel(title, graph_id, figure, subtitle=None):
-    # La altura se fija tanto en la figura Plotly como en el componente Dash.
-    # Esto evita que el gráfico se comprima dentro de su tarjeta.
-    figure.update_layout(height=460, autosize=True)
     children = [html.H3(title, className="panel-title")]
     if subtitle:
         children.append(html.P(subtitle, className="small-copy"))
-    children.append(dcc.Graph(
-        id=graph_id,
-        figure=figure,
-        config={"displayModeBar": False, "responsive": True},
-        style={"height": "460px", "width": "100%", "minHeight": "460px"}
-    ))
+    children.append(dcc.Graph(id=graph_id, figure=figure, config={"displayModeBar": False, "responsive": True}))
     return html.Div(children, className="panel chart-panel")
 
 
